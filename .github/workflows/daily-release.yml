@@ -4,6 +4,10 @@ name: eldono-de-la-tago
 # Ĝi enhavas html-paĝojn, xml-fontojn, sqlite3-datumbazon, 
 # vd ĉe https://github.com/revuloj/revo-fonto/releases
 
+permissions:
+  contents: write
+  packages: write
+
 on:
   schedule:
   # ĉiutage dum septembro (dum ni testas)

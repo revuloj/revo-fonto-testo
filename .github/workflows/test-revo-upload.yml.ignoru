@@ -1,5 +1,9 @@
 name: test-revo-upload
 
+permissions:
+  contents: read
+  packages: write
+
 on:
   push:
     branches:

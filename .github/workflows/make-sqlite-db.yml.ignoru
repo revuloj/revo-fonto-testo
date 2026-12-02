@@ -1,5 +1,9 @@
 name: make-sqlite-db
 
+permissions:
+  contents: read
+  packages: write
+
 on:
 ## tio funkcias nur por mane kreitaj eldonoj!
 ##  release:

@@ -1,5 +1,8 @@
 name: akceptu-redaktojn
 
+permissions:
+  contents: write
+
 on:
   push:
     branches:
